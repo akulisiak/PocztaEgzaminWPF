@@ -1,0 +1,32 @@
+﻿<Window x:Class="PocztaEgzaminWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PocztaEgzaminWPF"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <GroupBox Header="Rodzaj przesyłki" Margin="40,30,500,280">
+            <StackPanel>
+                <RadioButton Name="pocztowkaRadio" Content="Pocztówka" IsChecked="True" Margin="8px" />
+                <RadioButton Name="listRadio" Content="List" Margin="8px"/>
+                <RadioButton Name="paczkaRadio" Content="Paczka" Margin="8px"/>
+            </StackPanel>
+        </GroupBox>
+        <Button Name="sprawdzButton" Content="Sprawdź Cenę" HorizontalAlignment="Left" Margin="40,159,0,0" VerticalAlignment="Top" Width="260" Click="sprawdzButton_Click"/>
+        <Image Name="img" HorizontalAlignment="Left" Height="101" Margin="40,234,0,0" VerticalAlignment="Top" Width="157" Source="/img/pocztowka.png"/>
+        <Label Name="cenaLabel" Content="" HorizontalAlignment="Left" Margin="206,265,0,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="20"/>
+        <Button Name="zatwierdzButton" Content="Zatwierdź" HorizontalAlignment="Center" Margin="0,392,0,0" VerticalAlignment="Top" Width="720" Click="zatwierdzButton_Click"/>
+        <GroupBox Header="Dane adresowe" Margin="400,30,66,91">
+            <StackPanel>
+                <Label Content="Ulica z numerem" Margin="0,40,0,0" />
+                <TextBox Name="ulicaText" TextWrapping="Wrap" Text="" Width="314" />
+                <Label Content="Kod Pocztowy"  Margin="0,40,0,0"/>
+                <TextBox Name="kodPocztowyText" TextWrapping="Wrap" Text="" Width="314"/>
+                <Label Content="Miasto"  Margin="0,40,0,0"/>
+                <TextBox Name="miastoText" TextWrapping="Wrap" Text="" Width="314"/>
+            </StackPanel>
+        </GroupBox>
+    </Grid>
+</Window>

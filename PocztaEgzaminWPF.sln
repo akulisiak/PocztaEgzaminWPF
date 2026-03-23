@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PocztaEgzaminWPF", "PocztaEgzaminWPF\PocztaEgzaminWPF.csproj", "{CBD67F62-27CC-4FE3-92A8-84B8B4212F33}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CBD67F62-27CC-4FE3-92A8-84B8B4212F33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBD67F62-27CC-4FE3-92A8-84B8B4212F33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBD67F62-27CC-4FE3-92A8-84B8B4212F33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBD67F62-27CC-4FE3-92A8-84B8B4212F33}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4EAEEADE-70E1-4ABF-A313-B81F33D6EB88}
+	EndGlobalSection
+EndGlobal
